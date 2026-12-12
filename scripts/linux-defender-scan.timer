@@ -1,0 +1,10 @@
+[Unit]
+Description=Run the Linux Defender scan once a day
+
+[Timer]
+OnCalendar=daily
+RandomizedDelaySec=15m
+Persistent=true
+
+[Install]
+WantedBy=timers.target

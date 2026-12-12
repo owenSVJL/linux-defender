@@ -1,0 +1,12 @@
+[Desktop Entry]
+Type=Application
+Name=Linux Defender
+Name[fr]=Linux Defender
+Comment=Windows Security style antivirus for Linux
+Comment[fr]=Antivirus pour Linux dans le style de Windows Security
+Exec=linux-defender
+Icon=linux-defender
+Terminal=false
+Categories=System;Security;
+Keywords=antivirus;security;malware;scan;
+StartupNotify=true

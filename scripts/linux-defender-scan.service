@@ -1,0 +1,10 @@
+[Unit]
+Description=Linux Defender daily on-demand scan
+Documentation=file:%h/.local/share/doc/linux-defender/README.md
+
+[Service]
+Type=oneshot
+ExecStart=%h/.local/bin/linux-defender --scan %h --json
+Nice=10
+IOSchedulingClass=idle
+# The scanner is read-only unless automatic quarantine is enabled in the GUI.
